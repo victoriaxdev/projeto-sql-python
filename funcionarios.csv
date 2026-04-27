@@ -1,0 +1,11 @@
+id_funcionario,nome,idade,id_cargo,id_departamento
+1,Ana,30,2,1
+2,Bruno,25,1,2
+3,Carla,40,3,1
+4,Daniel,28,2,3
+5,Eduarda,35,4,4
+6,Felipe,22,1,1
+7,Gabriela,31,2,5
+8,Henrique,45,3,2
+9,Isabela,29,2,3
+10,Joao,33,5,4
